@@ -1,0 +1,64 @@
+# Default Tags
+
+The text to be process supports ALL MiniMessage tags. (colors, formats, gradient, etc)
+
+# Smallcaps
+
+Aliases: `<sc>, <smallcaps>`.
+
+This tag parse normal text (latin characters) to smallcaps.
+This tag can be closed: `<sc></sc>`.
+
+Example:
+```yaml
+  input: "Hello <sc>world</sc>"
+  output: "Hello ᴡᴏʀʟᴅ"
+```
+
+# Roman
+
+Aliases: `<rom>, <latin>, <roman>`.
+
+This tags parse numbers to roman/latin .
+This tag can be closed: `<latin></latin>`.
+
+Example:
+```yaml
+  input: "I have Sharpness <latin>4</latin>"
+  output: "I have Sharpness IV"
+```
+**WARNING:** The number to be parsed must be an integer between 0 and 3999.
+
+# PlaceholderAPI
+
+Aliases: `<papi>, <placeholderapi>`
+Arguments: `<papi:_placeholder_>`
+
+This tag will be replaced by a PlaceholderAPI placeholder (parsed).
+
+Example:
+```yaml
+  input: "Hello <papi:player_name>!"
+  output: "Hello Krysz_!"
+```
+
+# Title
+
+Aliases: `<title>`
+Arguments: `<title:'[title]':'[subtitle]':[fadeIn]:[stay]:[fadeOut]>`
+
+This tag sends a title (and subtitle if not empty) to the player with the time of `[fadeIn]:[stay]:[fadeOut]` in ticks (the time must be numbers, if not number, default value for all will be 20).
+
+The title and subtitle supports ALL tags of MiniMessage and MyMessage (custom tags).
+
+Example:
+```yaml
+  input: "<title:'<red>Welcome':'<sc><blue><papi:player_name>!':10:20:10>"
+  output:
+    title: <red>Welcome
+    subtitle: <blue>ᴋʀʏsᴢ_!
+```
+
+# Actionbar
+
+Comming soon..
