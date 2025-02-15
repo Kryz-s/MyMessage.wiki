@@ -21,7 +21,7 @@ Example:
 
 Aliases: `<rom>, <latin>, <roman>`.
 
-This tags parse numbers to roman/latin .
+This tag parse numbers to roman/latin .
 This tag can be closed: `<latin></latin>`.
 
 Example:
