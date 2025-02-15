@@ -8,6 +8,8 @@ Aliases: `<sc>, <smallcaps>`.
 
 This tag parse normal text (latin characters) to smallcaps.
 This tag can be closed: `<sc></sc>`.
+***
+
 
 Example:
 ```yaml
@@ -32,6 +34,7 @@ Example:
 # PlaceholderAPI
 
 Aliases: `<papi>, <placeholderapi>`
+
 Arguments: `<papi:_placeholder_>`
 
 This tag will be replaced by a PlaceholderAPI placeholder (parsed).
@@ -45,6 +48,7 @@ Example:
 # Title
 
 Aliases: `<title>`
+
 Arguments: `<title:'[title]':'[subtitle]':[fadeIn]:[stay]:[fadeOut]>`
 
 This tag sends a title (and subtitle if not empty) to the player with the time of `[fadeIn]:[stay]:[fadeOut]` in ticks (the time must be numbers, if not number, default value for all will be 20).
@@ -61,4 +65,4 @@ Example:
 
 # Actionbar
 
-Comming soon..
+Coming soon..
