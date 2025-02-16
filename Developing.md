@@ -4,7 +4,7 @@ You want create and add your custom tags? You can make it with my Register Syste
 
 Open the project in IntellIJ, VSCode or your favorite code editor.
 
-Compile the project with `./gradle build`
+Compile the project with `./gradle build` or use the jar on spigot
 
 Choose MyMessage-REALEASE-all.jar
 
