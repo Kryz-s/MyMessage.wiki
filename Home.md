@@ -8,6 +8,10 @@ The plugins intercepts text from:
 *  `Titles and subtitles.`
 *  `Actionbars.`
 
+
+> The message must start with the prefix symbol in config.yml
+
+
 See Tags system page for info of custom tags
 
 **Commands:**
