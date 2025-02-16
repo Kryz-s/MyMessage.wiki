@@ -9,3 +9,9 @@ The plugins intercepts text from:
 *  `Actionbars.`
 
 See Tags system page for info of custom tags
+
+**Commands:**
+
+Aliases: `/mymsg, /mm`
+
+* `/mymessage reload` - Reloads config.yml
