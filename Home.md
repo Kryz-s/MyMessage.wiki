@@ -19,3 +19,18 @@ See Tags system page for info of custom tags
 Aliases: `/mymsg, /mm`
 
 * `/mymessage reload` - Reloads config.yml
+
+***
+
+# Default `config.yml`
+
+```yaml
+
+# The prefix for processing messages
+prefix: "<mm>"
+
+reload: "<green>[MyMessage] Plugin reloaded!"
+
+help: "<green>[MyMessage] <gold>/mymessage reload"
+
+no-permission: "<red>[MyMessage] You don't have permission for this command!"```
