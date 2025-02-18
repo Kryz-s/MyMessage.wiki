@@ -12,9 +12,9 @@ The plugins intercepts text from:
 > The message must start with the prefix symbol in config.yml
 
 > Example:
-``yaml
+```yaml
   input: "<mm><red>Hello world!"
-````
+```
 
 
 See Tags system page for info of custom tags
