@@ -65,4 +65,13 @@ Example:
 
 # Actionbar
 
-Coming soon..
+Aliases: `<actionbar>, <acbar>, <bar>`
+
+Arguments: `<actionbar:'[text]'>`
+
+This tag send a actionbar to the player, the [text] support ALL MiniMessage and MyMessage tags.
+
+```yaml
+  input: "<actionbar:'<red><sc>Hello world!'>"
+  output: "<red>ʜᴇʟʟᴏ ᴡᴏʀʟᴅ!"
+```
