@@ -10,6 +10,7 @@ The plugins intercepts text from:
 
 
 > The message must start with the prefix symbol in config.yml
+
 > Example: <mm><red>Hello world!
 
 
