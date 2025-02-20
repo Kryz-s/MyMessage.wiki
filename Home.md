@@ -17,7 +17,7 @@ The plugins intercepts text from:
 ```
 
 
-See Tags system page for info of custom tags
+See [Tags system page](https://github.com/Kryz-s/MyMessage/wiki/Tags-System) for info about custom tags
 
 **Commands:**
 
