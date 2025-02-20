@@ -21,7 +21,7 @@ See [Tags system page](https://github.com/Kryz-s/MyMessage/wiki/Tags-System) for
 
 **Commands:**
 
-Aliases: `/mymsg, /mm`
+Aliases: `/mymsg, /mm, /mymessage`
 
 * `/mymessage reload` - Reloads config.yml
 
