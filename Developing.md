@@ -84,7 +84,7 @@ public class SendMessageTag implements PlayerTags {
                 ((argumentQueue, context) -> {
                     final String value = argumentQueue.popOr("Put the message").value();
                     final var component = ComponentProcessor.asMiniMessage(value, offlinePlayer);
-                    MyAdventureUtils.player(offlinePlayer.getUniqueId()).sendMessage(component);
+                    offlinePlayer.sendMessage(component);
                    return Tag.preProcessParsed(""); 
                 })
         );
