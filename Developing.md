@@ -2,6 +2,8 @@ You want create and add your custom tags? You can make it with my Register Syste
 
 # 1. Compile the plugin
 
+> If you have the jar from Spigot, skip this step.
+
 Open the project in IntellIJ, VSCode or your favorite code editor.
 
 Compile the project with `./gradle build` or use the jar on spigot
