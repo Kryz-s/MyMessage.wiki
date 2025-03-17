@@ -1,6 +1,6 @@
 # Welcome to the MyMessage wiki!
 
-This wiki explain the custom tags of this plugin.
+This wiki explains how the plugin works and how to use custom tags of this plugin.
 
 The plugins intercepts text from:
 
