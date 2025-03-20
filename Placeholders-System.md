@@ -8,7 +8,9 @@ YAML files can be organized into any number of subdirectories within MyMessage/p
 Example file structure:
 
 ```vbnet
-MyMessage/placeholders  
+MyMessage/
+ |
+placeholders  
  ├── global.yml  
  ├── messages/  
  │   ├── errors.yml  
