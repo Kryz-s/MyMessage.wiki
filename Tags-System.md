@@ -75,3 +75,13 @@ This tag send a actionbar to the player, the [text] support ALL MiniMessage and 
   input: "<actionbar:'<red><sc>Hello world!'>"
   output: "<red>ʜᴇʟʟᴏ ᴡᴏʀʟᴅ!"
 ```
+
+# Custom Placeholders
+
+Aliases: `<placeholder>, <p>, <myp>`
+
+Arguments: `<p:placeholder:arguments>`
+
+This tag parse the argument to some custom placeholder
+
+See [Placeholders System](https://github.com/Kryz-s/MyMessage/wiki/Placeholders-System)
