@@ -10,7 +10,7 @@ Example file structure:
 ```vbnet
 MyMessage/
  |
-placeholders  
+placeholders/  
  ├── global.yml  
  ├── messages/  
  │   ├── errors.yml  
