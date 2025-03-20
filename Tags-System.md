@@ -82,6 +82,8 @@ Aliases: `<placeholder>, <p>, <myp>`
 
 Arguments: `<p:placeholder:arguments>`
 
+Example: `<p:color-example:legacy>`
+
 This tag parse the argument to some custom placeholder
 
 See [Placeholders System](https://github.com/Kryz-s/MyMessage/wiki/Placeholders-System)
