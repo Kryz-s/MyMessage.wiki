@@ -34,6 +34,8 @@ Aliases: `/mymsg, /mm, /mymessage`
 # The prefix for processing messages
 prefix: "<mm>"
 
+debug: false
+
 reload: "<green>[MyMessage] Plugin reloaded!"
 
 help: "<green>[MyMessage] <gold>/mymessage reload"
