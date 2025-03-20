@@ -71,5 +71,5 @@ placeholders:
 | ------------- | ------------- | -------- |
 | %mm_welcome-message_legacy%  | legacy  | &cWelcome
 | %mm_welcome-message_console%  | console  | §cWelcome
-| %mm_welcome-message_minimessage%  | console  | \<red>Welcome
+| %mm_welcome-message_minimessage%  | minimessage  | \<red>Welcome
 
