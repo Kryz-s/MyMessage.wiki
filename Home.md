@@ -24,6 +24,7 @@ See [Tags system page](https://github.com/Kryz-s/MyMessage/wiki/Tags-System) for
 Aliases: `/mymsg, /mm, /mymessage`
 
 * `/mymessage reload` - Reloads config.yml
+* `/mymessage placeholder-reload` - Load all placeholder files (yaml files into placeholders directory) and load all placeholders.
 
 ***
 
