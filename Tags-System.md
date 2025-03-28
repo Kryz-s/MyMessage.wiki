@@ -76,6 +76,19 @@ This tag send a actionbar to the player, the [text] support ALL MiniMessage and 
   output: "<red>ʜᴇʟʟᴏ ᴡᴏʀʟᴅ!"
 ```
 
+# Sound
+
+Aliases: `<sound>`
+
+Arguments: `<actionbar:'[namespace:key]':[volume]:[pitch]>`
+> Namespace is optional, the default namespace is minecraft:
+
+This tag send a sound to the player, supports custom namespaces and custom resourcepack sounds.
+
+```yaml
+  input: "<sound:'minecraft:ambient.caves':0.5:1>"
+```
+
 # Custom Placeholders
 
 Aliases: `<placeholder>, <p>, <myp>`
