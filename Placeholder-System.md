@@ -2,6 +2,25 @@ This system allows the creation and management of custom placeholders through YA
 
 ***
 
+# default.yml
+## Default placeholder config of MyMessage
+
+```yaml
+placeholders:
+  example:
+    # accepts arguments
+    value: "<green>Hello {0}"
+    type: "text"
+  color-example:
+    # type: legacy, console
+    value: "<yellow>Test color example"
+    type: "color_text"
+  prefix:
+    value: "<gradient:gold:yellow><b>MyServer</b></gradient>"
+    type: "text"
+```
+***
+
 # File Structure
 YAML files can be organized into any number of subdirectories within MyMessage/placeholders/, providing a flexible structure.
 
