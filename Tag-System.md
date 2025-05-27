@@ -89,6 +89,25 @@ This tag send a sound to the player, supports custom namespaces and custom resou
   input: "<sound:'minecraft:ambient.caves':0.5:1>"
 ```
 
+# Repeat
+
+Aliases: `<repeat>`
+
+Arguments: `<repeat:[text]:[amount]:_[ticks]_>`
+> Amount is the amount of times to repeat the text.  
+> Ticks is every how many ticks the text will be sent, this is optional, for default is 20.  
+> The text supports all MiniMessage and MyMessage tags.  
+
+This tag sends a message to the player the number of times and every certain number of ticks indicated in the tag itself.
+
+# EasyPlaceholders
+
+Aliases: `<ap>, <easyph>, <easyplaceholders>`  
+Arguments: `<ap:[placeholder]>`
+
+**This tag requires [EasyPlaceholders plugin](https://modrinth.com/plugin/easyplaceholders).**  
+This tag will be replaced by placeholder value of placeholder argument of EasyPlaceholders plugin.
+
 # Custom Placeholders
 
 Aliases: `<placeholder>, <p>, <myp>`
