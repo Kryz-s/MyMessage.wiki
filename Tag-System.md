@@ -98,7 +98,12 @@ Arguments: `<repeat:[text]:[amount]:_[ticks]_>`
 > Ticks is every how many ticks the text will be sent, this is optional, for default is 20.  
 > The text supports all MiniMessage and MyMessage tags.  
 
-This tag sends a message to the player the number of times and every certain number of ticks indicated in the tag itself.
+This tag sends a message to the player the number of times and every certain number of ticks indicated in the tag itself.  
+
+Internal tags:
+Tags:
+  - `<repeat_amount>`
+  - `<repeat_total>`
 
 # EasyPlaceholders
 
