@@ -100,7 +100,7 @@ Arguments: `<repeat:[text]:[amount]:_[ticks]_>`
 
 This tag sends a message to the player the number of times and every certain number of ticks indicated in the tag itself.  
 
-Internal tags:
+## Internal tags:
 Tags:
   - `<repeat_amount>`
   - `<repeat_total>`
